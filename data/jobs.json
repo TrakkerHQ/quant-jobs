@@ -1,38 +1,5 @@
 [
   {
-    "id": 18518707,
-    "company_display": "Keyrock",
-    "title": "DeFi Quant Trader Intern (Credit)",
-    "location": "Brussels",
-    "url": "https://jobs.ashbyhq.com/keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T13:05:01.114000+00:00",
-    "date_discovered": "2026-10-29T13:07:33.049875+00:00"
-  },
-  {
-    "id": 18518955,
-    "company_display": "Bmo",
-    "title": "BMO Capital Markets Quantitative Trading Analyst \u2013 12\u201316 Month Co-op",
-    "location": "Toronto, ON, CAN",
-    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/BMO-Capital-Markets-Quantitative-Trading-Analyst---12-16-Month-Co-op_R260029657",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T13:45:27.147833+00:00",
-    "date_discovered": "2026-10-29T13:46:00.873252+00:00"
-  },
-  {
-    "id": 18519524,
-    "company_display": "Keyrock",
-    "title": "Innovation Quant Developer: Intern - DeFi/Corporate Development",
-    "location": "Brussels",
-    "url": "https://jobs.ashbyhq.com/keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-29T15:23:32.489000+00:00",
-    "date_discovered": "2026-10-29T15:38:01.708628+00:00"
-  },
-  {
     "id": 18526142,
     "company_display": "Brevan-Howard",
     "title": "6-Month Internship \u2013 Trading, Tel Aviv",
@@ -284,5 +251,16 @@
     "country": "us",
     "updated_at": null,
     "date_discovered": "2026-11-25T21:08:55.510576+00:00"
+  },
+  {
+    "id": 18688208,
+    "company_display": "S&P Global",
+    "title": "Index Design Intern",
+    "location": "Mumbai, Maharastra",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-11-29T19:17:58.504813+00:00",
+    "date_discovered": "2026-11-29T19:17:59.067161+00:00"
   }
 ]
