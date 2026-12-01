@@ -1,16 +1,5 @@
 [
   {
-    "id": 18526142,
-    "company_display": "Brevan-Howard",
-    "title": "6-Month Internship \u2013 Trading, Tel Aviv",
-    "location": "Israel",
-    "url": "https://brevanhoward.wd3.myworkdayjobs.com/en-US/BH_ExternalCareers/job/Israel/XMLNAME-6-Month-Internship---Trading--Tel-Aviv_JR101650",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-10-30T16:21:19.997346+00:00",
-    "date_discovered": "2026-10-30T16:21:20.665933+00:00"
-  },
-  {
     "id": 18541539,
     "company_display": "Franklin-Templeton",
     "title": "Intern (Investment Solutions/ AI Automation)",
@@ -187,28 +176,6 @@
     "date_discovered": "2026-11-19T16:16:53.249397+00:00"
   },
   {
-    "id": 18636546,
-    "company_display": "State Street",
-    "title": "State Street Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801343/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T00:00:00+00:00",
-    "date_discovered": "2026-11-20T07:08:11.711446+00:00"
-  },
-  {
-    "id": 18636549,
-    "company_display": "State Street",
-    "title": "State Street\u2019s Model Risk Management - Quantitative Analyst - 2027 Summer Internship",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-s-Model-Risk-Management---Quantitative-Analyst---2027-Summer-Internship_R-801342/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T00:00:00+00:00",
-    "date_discovered": "2026-11-20T07:08:11.726280+00:00"
-  },
-  {
     "id": 18640566,
     "company_display": "Santander",
     "title": "2027 Market Risk Summer Intern",
@@ -262,5 +229,16 @@
     "country": "international",
     "updated_at": "2026-11-29T19:17:58.504813+00:00",
     "date_discovered": "2026-11-29T19:17:59.067161+00:00"
+  },
+  {
+    "id": 18692894,
+    "company_display": "Bmo",
+    "title": "Global Markets Technical Summer Analyst 2028 Internship - New York",
+    "location": "New York, NY, USA",
+    "url": "https://bmo.wd3.myworkdayjobs.com/en-US/Campus/job/New-York-NY-USA/Global-Markets-Technical-Summer-Analyst-2028-Internship---New-York_R260032926",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-11-30T18:14:55.730913+00:00",
+    "date_discovered": "2026-11-30T18:14:56.819599+00:00"
   }
 ]
