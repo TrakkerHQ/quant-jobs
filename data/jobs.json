@@ -1,16 +1,5 @@
 [
   {
-    "id": 18544820,
-    "company_display": "Schonfeld Strategic Advisors",
-    "title": "2027 Emerging Markets and Delta One Quantitative Researcher/Strat Intern",
-    "location": "Hong Kong",
-    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8350719",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-03T20:02:10+00:00",
-    "date_discovered": "2026-11-03T20:06:16.705203+00:00"
-  },
-  {
     "id": 18551277,
     "company_display": "IMC Trading",
     "title": "Research Analyst Intern - Summer 2027",
@@ -42,17 +31,6 @@
     "country": "international",
     "updated_at": "2026-11-09T15:49:56.554051+00:00",
     "date_discovered": "2026-11-09T15:49:57.396658+00:00"
-  },
-  {
-    "id": 18580111,
-    "company_display": "Franklin-Templeton",
-    "title": "Investment Associate (Quantitative Research \u2013 FT Investment Solutions)",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://franklintempleton.wd5.myworkdayjobs.com/Invitation-Only/job/Boston-Massachusetts-United-States-of-America/Investment-Associate--Quantitative-Research---FT-Investment-Solutions-_870409/apply",
-    "skill_level": "entry",
-    "country": "us",
-    "updated_at": "2026-11-04T00:00:00+00:00",
-    "date_discovered": "2026-11-10T12:48:58.197712+00:00"
   },
   {
     "id": 18588930,
@@ -262,5 +240,16 @@
     "country": "international",
     "updated_at": "2026-12-03T08:12:57.315396+00:00",
     "date_discovered": "2026-12-03T08:12:58.032313+00:00"
+  },
+  {
+    "id": 18719293,
+    "company_display": "Teza",
+    "title": "Teza 2027 \"Quantitative Research\" Internship",
+    "location": "London",
+    "url": "https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-04T15:46:23.222000+00:00",
+    "date_discovered": "2026-12-04T16:06:57.571578+00:00"
   }
 ]
