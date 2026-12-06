@@ -1,16 +1,5 @@
 [
   {
-    "id": 18551277,
-    "company_display": "IMC Trading",
-    "title": "Research Analyst Intern - Summer 2027",
-    "location": "Chicago, USA",
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/4823946101",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-04T19:39:52+00:00",
-    "date_discovered": "2026-11-04T20:05:10.780767+00:00"
-  },
-  {
     "id": 18563832,
     "company_display": "Bmo",
     "title": "Quantitative Analyst, Summer 2027 (Co-op/Internship) - 4 Months",
@@ -251,5 +240,16 @@
     "country": "international",
     "updated_at": "2026-12-04T15:46:23.222000+00:00",
     "date_discovered": "2026-12-04T16:06:57.571578+00:00"
+  },
+  {
+    "id": 18725380,
+    "company_display": "Keyrock",
+    "title": "DeFi Quant Research Intern (Digital Assets Market Making) - Brussels",
+    "location": "London",
+    "url": "https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-06T00:43:41.689000+00:00",
+    "date_discovered": "2026-12-06T01:07:41.857001+00:00"
   }
 ]
