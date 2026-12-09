@@ -176,6 +176,17 @@
     "date_discovered": "2026-11-30T18:14:56.819599+00:00"
   },
   {
+    "id": 18699573,
+    "company_display": "State Street",
+    "title": "State Street Enterprise Risk Management - Market Risk Internship - Summer 2027",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Market-Risk-Internship---Summer-2027_R-801739/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T15:44:37.864636+00:00"
+  },
+  {
     "id": 18699575,
     "company_display": "State Street",
     "title": "State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations - Summer Internship 2027",
@@ -251,5 +262,27 @@
     "country": "us",
     "updated_at": "2026-12-08T04:14:50+00:00",
     "date_discovered": "2026-12-08T05:01:26.551239+00:00"
+  },
+  {
+    "id": 18736812,
+    "company_display": "Keyrock",
+    "title": "DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels",
+    "location": "London",
+    "url": "https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-08T14:20:53.092000+00:00",
+    "date_discovered": "2026-12-08T14:37:21.303189+00:00"
+  },
+  {
+    "id": 18737007,
+    "company_display": "Wincent",
+    "title": "Quantitative Research Internship - Quant Research/Trading - starting Summer 2027",
+    "location": "Bratislava",
+    "url": "https://jobs.ashbyhq.com/wincent/84911913-45bc-4263-aa01-9035ed87a3a6",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-08T15:00:09.529000+00:00",
+    "date_discovered": "2026-12-08T15:07:41.066058+00:00"
   }
 ]
