@@ -1,16 +1,5 @@
 [
   {
-    "id": 18574728,
-    "company_display": "Invesco",
-    "title": "Intern, Quantitative Research (6 months fixed-term contract)",
-    "location": "Frankfurt, Hesse",
-    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Frankfurt-Hesse/Intern--Quantitative-Research--6-months-fixed-term-contract-_R-15889",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-09T15:49:56.554051+00:00",
-    "date_discovered": "2026-11-09T15:49:57.396658+00:00"
-  },
-  {
     "id": 18588930,
     "company_display": "Stepstone-Group",
     "title": "2027 AI Quant Summer Analyst",
@@ -284,5 +273,16 @@
     "country": "international",
     "updated_at": "2026-12-08T15:00:09.529000+00:00",
     "date_discovered": "2026-12-08T15:07:41.066058+00:00"
+  },
+  {
+    "id": 18755122,
+    "company_display": "Barclays",
+    "title": "Quantitative Analytics Analyst Graduate Programme 2027 Singapore",
+    "location": "Singapore, Marina Bay Financial Tower 2",
+    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/Singapore-Marina-Bay-Financial-Tower-2/Quantitative-Analytics-Analyst-Graduate-Programme-2027-Singapore_JR-0000143844",
+    "skill_level": "entry",
+    "country": "international",
+    "updated_at": "2026-12-11T08:12:10.656071+00:00",
+    "date_discovered": "2026-12-11T08:12:12.582732+00:00"
   }
 ]
