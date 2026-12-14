@@ -1,16 +1,5 @@
 [
   {
-    "id": 18593444,
-    "company_display": "IMC Trading",
-    "title": "Graduate Risk Analyst",
-    "location": "Amsterdam, Netherlands",
-    "url": "https://job-boards.eu.greenhouse.io/imc/jobs/5035003101",
-    "skill_level": "entry",
-    "country": "international",
-    "updated_at": "2026-11-12T13:58:22+00:00",
-    "date_discovered": "2026-11-12T14:05:10.753742+00:00"
-  },
-  {
     "id": 18602913,
     "company_display": "ExodusPoint Capital Management",
     "title": "Quantitative Internship \u2013 Hong Kong",
@@ -143,6 +132,28 @@
     "date_discovered": "2026-11-30T18:14:56.819599+00:00"
   },
   {
+    "id": 18699573,
+    "company_display": "State Street",
+    "title": "State Street Enterprise Risk Management - Market Risk Internship - Summer 2027",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Market-Risk-Internship---Summer-2027_R-801739/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T15:44:37.864636+00:00"
+  },
+  {
+    "id": 18699575,
+    "company_display": "State Street",
+    "title": "State Street Enterprise Risk Management - Centralized Modeling, Analytics and Operations - Summer Internship 2027",
+    "location": "Boston, Massachusetts, USA",
+    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Enterprise-Risk-Management---Centralized-Modeling--Analytics-and-Operations---Summer-Internship-2027_R-801735/apply",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-01T00:00:00+00:00",
+    "date_discovered": "2026-12-01T15:44:37.914474+00:00"
+  },
+  {
     "id": 18706786,
     "company_display": "Sia Partners",
     "title": "Final Year Internship Consultant - Risk & Sustainability",
@@ -152,17 +163,6 @@
     "country": "international",
     "updated_at": "2026-12-02T16:37:22.942000+00:00",
     "date_discovered": "2026-12-02T17:06:45.995779+00:00"
-  },
-  {
-    "id": 18711183,
-    "company_display": "Invesco",
-    "title": "Intern, Quantitive Portfolio Management (6 month FTC - ideally starting March 2027)",
-    "location": "Frankfurt, Hesse",
-    "url": "https://invesco.wd1.myworkdayjobs.com/en-US/IVZ/job/Frankfurt-Hesse/Intern--Quantitive-Portfolio-Management--6-month-FTC---ideally-starting-March-2027-_R-15858-2",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-12-03T08:12:57.315396+00:00",
-    "date_discovered": "2026-12-03T08:12:58.032313+00:00"
   },
   {
     "id": 18719293,
@@ -240,5 +240,16 @@
     "country": "international",
     "updated_at": "2026-12-11T08:12:10.656071+00:00",
     "date_discovered": "2026-12-11T08:12:12.582732+00:00"
+  },
+  {
+    "id": 18765103,
+    "company_display": "Goldman Sachs",
+    "title": "2028 | Americas | New York | Asset & Wealth Management, Quantitative Solutions | Summer Analyst",
+    "location": "New York, NY, USA",
+    "url": "https://higher.gs.com/roles/189893",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": null,
+    "date_discovered": "2026-12-13T20:35:47.120727+00:00"
   }
 ]
