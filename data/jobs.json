@@ -1,16 +1,5 @@
 [
   {
-    "id": 18602913,
-    "company_display": "ExodusPoint Capital Management",
-    "title": "Quantitative Internship \u2013 Hong Kong",
-    "location": "Hong Kong",
-    "url": "https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-13T21:13:38+00:00",
-    "date_discovered": "2026-11-13T21:38:05.693079+00:00"
-  },
-  {
     "id": 18610291,
     "company_display": "SIG",
     "title": "Quantitative Trader Internship: November 2027",
@@ -242,14 +231,25 @@
     "date_discovered": "2026-12-11T08:12:12.582732+00:00"
   },
   {
-    "id": 18765103,
-    "company_display": "Goldman Sachs",
-    "title": "2028 | Americas | New York | Asset & Wealth Management, Quantitative Solutions | Summer Analyst",
-    "location": "New York, NY, USA",
-    "url": "https://higher.gs.com/roles/189893",
+    "id": 18768651,
+    "company_display": "Schonfeld Strategic Advisors",
+    "title": "2027 LATAM Investment Analyst Intern",
+    "location": "S\u00e3o Paulo, Brazil",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8485266",
     "skill_level": "intern",
-    "country": "us",
-    "updated_at": null,
-    "date_discovered": "2026-12-13T20:35:47.120727+00:00"
+    "country": "international",
+    "updated_at": "2026-12-14T16:21:48+00:00",
+    "date_discovered": "2026-12-14T16:36:03.754314+00:00"
+  },
+  {
+    "id": 18773850,
+    "company_display": "Marsh McLennan",
+    "title": "Intern - Investments",
+    "location": "Mumbai, India",
+    "url": "https://mmc.wd1.myworkdayjobs.com/MMC/job/Mumbai---Hiranandani/Intern---Investments_R_374007/apply",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-15T00:00:00+00:00",
+    "date_discovered": "2026-12-15T12:47:46.895164+00:00"
   }
 ]
