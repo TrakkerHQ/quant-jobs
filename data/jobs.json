@@ -1,49 +1,5 @@
 [
   {
-    "id": 18610291,
-    "company_display": "SIG",
-    "title": "Quantitative Trader Internship: November 2027",
-    "location": "Sydney, Australia",
-    "url": "https://careers-sig.icims.com/jobs/11194/login",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-16T04:34:18+00:00",
-    "date_discovered": "2026-11-16T05:05:13.553422+00:00"
-  },
-  {
-    "id": 18611633,
-    "company_display": "Keyrock",
-    "title": "DeFi Quant Trader Intern (Credit) - London",
-    "location": "London",
-    "url": "https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-16T13:02:21.716000+00:00",
-    "date_discovered": "2026-11-16T13:07:41.262300+00:00"
-  },
-  {
-    "id": 18614172,
-    "company_display": "Keyrock",
-    "title": "Innovation Quant Developer Intern (DeFi/Corporate Development) - London",
-    "location": "London",
-    "url": "https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd",
-    "skill_level": "intern",
-    "country": "international",
-    "updated_at": "2026-11-16T21:34:10.506000+00:00",
-    "date_discovered": "2026-11-16T21:38:05.692864+00:00"
-  },
-  {
-    "id": 18618810,
-    "company_display": "State Street",
-    "title": "State Street Investment Management- Client Portfolio Management - 2027 Summer Internship",
-    "location": "Boston, Massachusetts, USA",
-    "url": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/State-Street-Investment-Management--Client-Portfolio-Management---2027-Summer-Internship_R-801215-1/apply",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-17T00:00:00+00:00",
-    "date_discovered": "2026-11-17T15:44:21.044713+00:00"
-  },
-  {
     "id": 18625598,
     "company_display": "Cme-Group",
     "title": "Quantitative Data & AI Analytics Intern - Year Round",
@@ -240,5 +196,27 @@
     "country": "international",
     "updated_at": "2026-12-14T16:21:48+00:00",
     "date_discovered": "2026-12-14T16:36:03.754314+00:00"
+  },
+  {
+    "id": 18787559,
+    "company_display": "Man Group",
+    "title": "2027 Systematic Quant Researcher Internship (6-Month Off-Cycle)",
+    "location": "London",
+    "url": "https://job-boards.eu.greenhouse.io/mangroup/jobs/5082551101",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-17T17:48:37+00:00",
+    "date_discovered": "2026-12-17T18:06:06.910248+00:00"
+  },
+  {
+    "id": 18788487,
+    "company_display": "Schonfeld Strategic Advisors",
+    "title": "2027 Quantitative Research Intern",
+    "location": "Greenwich, Connecticut, USA",
+    "url": "https://job-boards.greenhouse.io/schonfeld/jobs/8498386",
+    "skill_level": "intern",
+    "country": "us",
+    "updated_at": "2026-12-17T20:41:54+00:00",
+    "date_discovered": "2026-12-17T21:06:00.013376+00:00"
   }
 ]
