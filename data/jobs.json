@@ -1,16 +1,5 @@
 [
   {
-    "id": 18640566,
-    "company_display": "Santander",
-    "title": "2027 Market Risk Summer Intern",
-    "location": "Madison Ave Corp",
-    "url": "https://santander.wd3.myworkdayjobs.com/en-US/SantanderCareers/job/Madison-Ave-Corp/XMLNAME-2027-Market-Risk-Summer-Intern_Req1636216",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-20T20:44:08.945423+00:00",
-    "date_discovered": "2026-11-20T20:44:12.475524+00:00"
-  },
-  {
     "id": 18648576,
     "company_display": "Barclays",
     "title": "Markets Quantitative Analyst Summer Internship Program 2028 New York",
@@ -207,5 +196,27 @@
     "country": "international",
     "updated_at": "2026-12-18T17:46:29.418422+00:00",
     "date_discovered": "2026-12-18T17:46:32.689507+00:00"
+  },
+  {
+    "id": 18801037,
+    "company_display": "Cme-Group",
+    "title": "Quant Risk Development Intern",
+    "location": "Bangalore - Bagmane Tridib",
+    "url": "https://cmegroup.wd1.myworkdayjobs.com/en-US/cme_careers/job/Bangalore---Bagmane-Tridib/Quant-Risk-Development-Intern_35160",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T05:13:19.581075+00:00",
+    "date_discovered": "2026-12-21T05:13:19.975003+00:00"
+  },
+  {
+    "id": 18802916,
+    "company_display": "Rbc",
+    "title": "2027 Summer - GRM, Quantitative Risk Intern (4 Months)",
+    "location": "TORONTO, Ontario, Canada",
+    "url": "https://rbc.wd3.myworkdayjobs.com/en-US/RBCGLOBAL1/job/TORONTO-Ontario-Canada/XMLNAME-2027-Summer---GRM--Quantitative-Risk-Intern--4-Months-_R-0000195404",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-21T15:43:13.160619+00:00",
+    "date_discovered": "2026-12-21T15:43:36.783271+00:00"
   }
 ]
