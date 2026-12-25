@@ -1,27 +1,5 @@
 [
   {
-    "id": 18648576,
-    "company_display": "Barclays",
-    "title": "Markets Quantitative Analyst Summer Internship Program 2028 New York",
-    "location": "New York, 745 7th Avenue",
-    "url": "https://barclays.wd3.myworkdayjobs.com/en-US/External_Career_Site_Barclays/job/New-York-745-7th-Avenue/Markets-Quantitative-Analyst-Summer-Internship-Program-2028-New-York_JR-0000139049",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-23T05:10:59.459247+00:00",
-    "date_discovered": "2026-11-23T05:11:03.099352+00:00"
-  },
-  {
-    "id": 18659136,
-    "company_display": "JPMorgan",
-    "title": "2027 Market Risk Management Internship - Emerging Talent Summer Experience Program",
-    "location": "New York, NY, USA",
-    "url": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210811859",
-    "skill_level": "intern",
-    "country": "us",
-    "updated_at": "2026-11-24T00:00:00+00:00",
-    "date_discovered": "2026-11-24T17:14:05.873346+00:00"
-  },
-  {
     "id": 18667657,
     "company_display": "Two Sigma",
     "title": "Quantitative Trader - Full-Time Campus Hire",
@@ -218,5 +196,38 @@
     "country": "us",
     "updated_at": "2026-12-23T15:48:33+00:00",
     "date_discovered": "2026-12-23T16:06:56.600213+00:00"
+  },
+  {
+    "id": 18819983,
+    "company_display": "S&P Global",
+    "title": "Summer Intern - Client Analytics and Insights | Totem",
+    "location": "London, UK",
+    "url": "https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/London-UK/Summer-Intern---Client-Analytics-and-Insights---Totem_333901-1",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-24T14:47:04.938171+00:00",
+    "date_discovered": "2026-12-24T14:47:05.707476+00:00"
+  },
+  {
+    "id": 18820783,
+    "company_display": "Point72",
+    "title": "Quantitative Researcher Intern",
+    "location": "London, Paris, Hong Kong",
+    "url": "https://boards.greenhouse.io/point72/jobs/8999284002?gh_jid=8999284002",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-24T17:56:22+00:00",
+    "date_discovered": "2026-12-24T18:05:30.803961+00:00"
+  },
+  {
+    "id": 18820785,
+    "company_display": "Point72",
+    "title": "Quantitative Researcher Intern",
+    "location": "Singapore",
+    "url": "https://boards.greenhouse.io/point72/jobs/8486835002?gh_jid=8486835002",
+    "skill_level": "intern",
+    "country": "international",
+    "updated_at": "2026-12-24T17:54:24+00:00",
+    "date_discovered": "2026-12-24T18:05:30.943924+00:00"
   }
 ]
